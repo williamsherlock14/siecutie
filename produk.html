@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produk | SieCutie</title>
+<link rel="icon" type="image/png" href="img/logo.png">
+<meta name="description" content="Koleksi jepit rambut dan pin clay handmade SieCutie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="top">
+  <a class="logo" href="index.html">
+    <img src="img/logo.png" alt="Logo SieCutie">
+    <span>SieCutie</span>
+  </a>
+
+  <nav>
+      <a href="index.html">Home</a>
+      <a href="produk.html">Produk</a>
+      <a href="custom.html">Custom</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+  <button class="cart-btn" id="openCart" aria-label="Buka keranjang">
+    Keranjang <span id="cartCount">0</span>
+  </button>
+</header>
+
+<main>
+
+<!-- PRODUK -->
+<section id="produk" class="sec">
+  <h2>Koleksi SieCutie</h2>
+  <p class="sub">Ketuk foto untuk melihat deskripsi singkat.</p>
+
+  <div class="chips" role="group" aria-label="Filter produk">
+    <button class="chip on" data-filter="all">Semua (27)</button>
+    <button class="chip" data-filter="jepit">Jepit Rambut (18)</button>
+    <button class="chip" data-filter="pin">Pin (9)</button>
+  </div>
+
+  <div class="grid">
+
+    <!-- JEPIT RAMBUT -->
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-apel-hijau" aria-label="Lihat detail Jepit Apel Hijau">
+        <img src="img/jepit-apel-hijau.jpg" alt="Jepit Apel Hijau" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Apel Hijau</h3>
+        <p>Apel hijau segar yang bikin rambut ikut cerah.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-apel-hijau">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-apel-merah" aria-label="Lihat detail Jepit Apel Merah">
+        <img src="img/jepit-apel-merah.jpg" alt="Jepit Apel Merah" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Apel Merah</h3>
+        <p>Apel merah manis, cocok untuk semua hari.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-apel-merah">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-daun-clover-hijau" aria-label="Lihat detail Jepit Daun Clover">
+        <img src="img/jepit-daun-clover-hijau.jpg" alt="Jepit Daun Clover" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Daun Clover</h3>
+        <p>Si hijau pembawa hoki.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-daun-clover-hijau">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-urat-marah" aria-label="Lihat detail Jepit Urat Marah">
+        <img src="img/jepit-urat-marah.jpg" alt="Jepit Urat Marah" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Urat Marah</h3>
+        <p>Simbol kesal ala komik, tapi lucu.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-urat-marah">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-ikan-coklat" aria-label="Lihat detail Jepit Ikan Coklat">
+        <img src="img/jepit-ikan-coklat.jpg" alt="Jepit Ikan Coklat" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Ikan Coklat</h3>
+        <p>Ikan kecil berwarna cokelat hangat.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="jepit-ikan-coklat">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-jamur-merah" aria-label="Lihat detail Jepit Jamur Merah">
+        <img src="img/jepit-jamur-merah.jpg" alt="Jepit Jamur Merah" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Jamur Merah</h3>
+        <p>Jamur merah berbintik putih ala dongeng.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="jepit-jamur-merah">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-kelinci-biru" aria-label="Lihat detail Jepit Kelinci Biru">
+        <img src="img/jepit-kelinci-biru.jpg" alt="Jepit Kelinci Biru" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Kelinci Biru</h3>
+        <p>Kelinci biru lembut, favorit pencinta pastel.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="jepit-kelinci-biru">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-kelinci-pink" aria-label="Lihat detail Jepit Kelinci Pink">
+        <img src="img/jepit-kelinci-pink.jpg" alt="Jepit Kelinci Pink" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Kelinci Pink</h3>
+        <p>Kelinci pink bertelinga panjang dan berpita.</p>
+        <div class="row"><span class="tag">Rp12.000</span><button class="add" data-add="jepit-kelinci-pink">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-kucing-biru" aria-label="Lihat detail Jepit Kucing Biru">
+        <img src="img/jepit-kucing-biru.jpg" alt="Jepit Kucing Biru" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Kucing Biru</h3>
+        <p>Kucing biru dengan wajah santai.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="jepit-kucing-biru">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-narutomaki-biru" aria-label="Lihat detail Jepit Narutomaki Biru">
+        <img src="img/jepit-narutomaki-biru.jpg" alt="Jepit Narutomaki Biru" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Narutomaki Biru</h3>
+        <p>Narutomaki putih dengan pusaran biru.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-narutomaki-biru">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-narutomaki-pink" aria-label="Lihat detail Jepit Narutomaki Pink">
+        <img src="img/jepit-narutomaki-pink.jpg" alt="Jepit Narutomaki Pink" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Narutomaki Pink</h3>
+        <p>Narutomaki putih dengan pusaran pink.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-narutomaki-pink">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-penyu-hijau" aria-label="Lihat detail Jepit Penyu Hijau">
+        <img src="img/jepit-penyu-hijau.jpg" alt="Jepit Penyu Hijau" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Penyu Hijau</h3>
+        <p>Penyu hijau mungil dengan cangkang bertekstur.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="jepit-penyu-hijau">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-puding" aria-label="Lihat detail Jepit Puding">
+        <img src="img/jepit-puding.jpg" alt="Jepit Puding" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Puding</h3>
+        <p>Puding kuning dengan ceri di atasnya.</p>
+        <div class="row"><span class="tag">Rp12.000</span><button class="add" data-add="jepit-puding">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-sayap-putih" aria-label="Lihat detail Jepit Sayap Putih">
+        <img src="img/jepit-sayap-putih.jpg" alt="Jepit Sayap Putih" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Sayap Putih</h3>
+        <p>Sayap putih kecil seperti malaikat.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-sayap-putih">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-stroberi-pink" aria-label="Lihat detail Jepit Stroberi Pink">
+        <img src="img/jepit-stroberi-pink.jpg" alt="Jepit Stroberi Pink" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Stroberi Pink</h3>
+        <p>Stroberi pink ditemani bintang kecil.</p>
+        <div class="row"><span class="tag">Rp12.000</span><button class="add" data-add="jepit-stroberi-pink">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-telor-mata-sapi" aria-label="Lihat detail Jepit Telur Mata Sapi">
+        <img src="img/jepit-telor-mata-sapi.jpg" alt="Jepit Telur Mata Sapi" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Telur Mata Sapi</h3>
+        <p>Sarapan favoritmu, versi aksesoris.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-telor-mata-sapi">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-tomat" aria-label="Lihat detail Jepit Tomat">
+        <img src="img/jepit-tomat.jpg" alt="Jepit Tomat" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Tomat</h3>
+        <p>Tomat merah mengilap dengan daun hijau.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="jepit-tomat">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="jepit">
+      <button class="photo" data-open="jepit-kucing-pink" aria-label="Lihat detail Jepit Kucing Pink">
+        <img src="img/jepit-kucing-pink.jpg" alt="Jepit Kucing Pink" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Jepit Kucing Pink</h3>
+        <p>Kucing pink berwajah polos.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="jepit-kucing-pink">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <!-- PIN -->
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-bebek" aria-label="Lihat detail Pin Bebek">
+        <img src="img/pin-bebek.jpg" alt="Pin Bebek" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Bebek</h3>
+        <p>Bebek kuning kecil yang ceria.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="pin-bebek">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-capybara" aria-label="Lihat detail Pin Capybara">
+        <img src="img/pin-capybara.jpg" alt="Pin Capybara" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Capybara</h3>
+        <p>Capybara cokelat yang santai.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="pin-capybara">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-hantu" aria-label="Lihat detail Pin Hantu">
+        <img src="img/pin-hantu.jpg" alt="Pin Hantu" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Hantu</h3>
+        <p>Hantu putih yang malu-malu.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="pin-hantu">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-ikan-pari" aria-label="Lihat detail Pin Ikan Pari">
+        <img src="img/pin-ikan-pari.jpg" alt="Pin Ikan Pari" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Ikan Pari</h3>
+        <p>Ikan pari biru yang tersenyum.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="pin-ikan-pari">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-onigiri" aria-label="Lihat detail Pin Onigiri">
+        <img src="img/pin-onigiri.jpg" alt="Pin Onigiri" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Onigiri</h3>
+        <p>Onigiri dengan nori hitam.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="pin-onigiri">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-topi-jerami" aria-label="Lihat detail Pin Topi Jerami">
+        <img src="img/pin-topi-jerami.jpg" alt="Pin Topi Jerami" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Topi Jerami</h3>
+        <p>Topi jerami dengan pita merah.</p>
+        <div class="row"><span class="tag">Rp11.000</span><button class="add" data-add="pin-topi-jerami">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-tulip-pink" aria-label="Lihat detail Pin Tulip Pink">
+        <img src="img/pin-tulip-pink.jpg" alt="Pin Tulip Pink" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Tulip Pink</h3>
+        <p>Tulip pink dengan daun hijau berlapis.</p>
+        <div class="row"><span class="tag">Rp12.000</span><button class="add" data-add="pin-tulip-pink">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-apel-merah" aria-label="Lihat detail Pin Apel Merah">
+        <img src="img/pin-apel-merah.jpg" alt="Pin Apel Merah" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Apel Merah</h3>
+        <p>Apel merah untuk tas dan jaketmu.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="pin-apel-merah">+ Keranjang</button></div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="pin">
+      <button class="photo" data-open="pin-bintang-kuning" aria-label="Lihat detail Pin Bintang Kuning">
+        <img src="img/pin-bintang-kuning.jpg" alt="Pin Bintang Kuning" loading="lazy">
+      </button>
+      <div class="info">
+        <h3>Pin Bintang Kuning</h3>
+        <p>Bintang kuning lembut yang simpel.</p>
+        <div class="row"><span class="tag">Rp10.000</span><button class="add" data-add="pin-bintang-kuning">+ Keranjang</button></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  © <span id="year"></span> SieCutie. Dibuat dengan tangan dan banyak sayang.
+</footer>
+
+<!-- MODAL DETAIL -->
+<dialog id="modal" aria-labelledby="mTitle">
+  <button class="x" data-close aria-label="Tutup">×</button>
+  <img id="mImg" alt="">
+  <div class="mbody">
+    <h3 id="mTitle"></h3>
+    <p id="mDesc"></p>
+    <span class="tag" id="mPrice"></span>
+    <div class="row">
+      <div class="qty">
+        <button id="mMinus" aria-label="Kurangi">−</button>
+        <span id="mQty">1</span>
+        <button id="mPlus" aria-label="Tambah">+</button>
+      </div>
+      <button class="btn" id="mAdd">Masukkan keranjang</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- KERANJANG -->
+<div class="veil" id="veil"></div>
+
+<aside class="drawer" id="drawer" aria-label="Keranjang">
+  <div class="dhead">
+    <h3>Keranjang</h3>
+    <button class="x" data-closecart aria-label="Tutup keranjang">×</button>
+  </div>
+
+  <div id="items" class="items"></div>
+
+  <div class="dfoot" id="dfoot">
+    <label>
+      Nama kamu
+      <input id="cName" placeholder="Opsional">
+    </label>
+
+    <label>
+      Catatan
+      <textarea id="cNote" rows="2" placeholder="Contoh: alamat, atau minta warna lain"></textarea>
+    </label>
+
+    <div class="total">
+      <span>Total (belum ongkir)</span>
+      <b id="total"></b>
+    </div>
+
+    <button class="btn wa" id="chkWa">Checkout via WhatsApp</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<!-- DATA PRODUK -->
+<script>
+window.SC = {
+  "wa": "6285179723825",
+  "ig": "esieebzla",
+  "brand": "SieCutie",
+  "products": {
+    "jepit-apel-hijau": {"id":"jepit-apel-hijau","name":"Jepit Apel Hijau","cat":"jepit","price":10000,"short":"Apel hijau segar yang bikin rambut ikut cerah.","desc":"Apel hijau mungil dari clay, dicat tangan dengan belahan kuning dan tangkai kecil. Terpasang di jepit logam yang pas untuk poni atau sisi rambut."},
+    "jepit-apel-merah": {"id":"jepit-apel-merah","name":"Jepit Apel Merah","cat":"jepit","price":10000,"short":"Apel merah manis, cocok untuk semua hari.","desc":"Apel merah berkilau dengan daun hijau kecil. Ringan dipakai, gampang dipadukan dengan outfit apa pun."},
+    "jepit-daun-clover-hijau": {"id":"jepit-daun-clover-hijau","name":"Jepit Daun Clover","cat":"jepit","price":10000,"short":"Si hijau pembawa hoki.","desc":"Daun clover empat helai warna hijau segar. Simpel, manis, dan cocok untuk gaya sehari-hari."},
+    "jepit-urat-marah": {"id":"jepit-urat-marah","name":"Jepit Urat Marah","cat":"jepit","price":10000,"short":"Simbol kesal ala komik, tapi lucu.","desc":"Tanda urat marah merah seperti di komik. Pas untuk kamu yang suka aksesoris unik dan sedikit jahil."},
+    "jepit-ikan-coklat": {"id":"jepit-ikan-coklat","name":"Jepit Ikan Coklat","cat":"jepit","price":11000,"short":"Ikan kecil berwarna cokelat hangat.","desc":"Ikan clay dengan detail sisik yang dilukis tangan. Tampil lucu dan beda dari jepit pada umumnya."},
+    "jepit-jamur-merah": {"id":"jepit-jamur-merah","name":"Jepit Jamur Merah","cat":"jepit","price":11000,"short":"Jamur merah berbintik putih ala dongeng.","desc":"Jamur merah dengan bintik putih dan wajah mungil. Bikin tampilan rambut terasa seperti cerita fantasi."},
+    "jepit-kelinci-biru": {"id":"jepit-kelinci-biru","name":"Jepit Kelinci Biru","cat":"jepit","price":11000,"short":"Kelinci biru lembut, favorit pencinta pastel.","desc":"Kelinci kecil warna biru muda dengan wajah imut. Warna pastelnya mudah dipadukan."},
+    "jepit-kelinci-pink": {"id":"jepit-kelinci-pink","name":"Jepit Kelinci Pink","cat":"jepit","price":12000,"short":"Kelinci pink bertelinga panjang dan berpita.","desc":"Kelinci pink dengan telinga panjang dan pita biru kecil. Detailnya paling banyak, jadi paling gemas."},
+    "jepit-kucing-biru": {"id":"jepit-kucing-biru","name":"Jepit Kucing Biru","cat":"jepit","price":11000,"short":"Kucing biru dengan wajah santai.","desc":"Kucing biru muda berwajah imut dengan telinga lancip. Cocok untuk pencinta kucing."},
+    "jepit-narutomaki-biru": {"id":"jepit-narutomaki-biru","name":"Jepit Narutomaki Biru","cat":"jepit","price":10000,"short":"Narutomaki putih dengan pusaran biru.","desc":"Narutomaki bergelombang dengan pusaran biru muda. Lucu dan menyatu dengan warna rambut gelap maupun terang."},
+    "jepit-narutomaki-pink": {"id":"jepit-narutomaki-pink","name":"Jepit Narutomaki Pink","cat":"jepit","price":10000,"short":"Narutomaki putih dengan pusaran pink.","desc":"Narutomaki dengan pusaran pink muda. Pasangan manis untuk versi birunya."},
+    "jepit-penyu-hijau": {"id":"jepit-penyu-hijau","name":"Jepit Penyu Hijau","cat":"jepit","price":11000,"short":"Penyu hijau mungil dengan cangkang bertekstur.","desc":"Penyu clover hijau dengan pola cangkang yang dilukis rapi. Tenang dan menggemaskan."},
+    "jepit-puding": {"id":"jepit-puding","name":"Jepit Puding","cat":"jepit","price":12000,"short":"Puding kuning dengan ceri di atasnya.","desc":"Puding kuning dengan lelehan karamel dan ceri merah di puncaknya. Detail paling manis di koleksi jepit."},
+    "jepit-sayap-putih": {"id":"jepit-sayap-putih","name":"Jepit Sayap Putih","cat":"jepit","price":10000,"short":"Sayap putih kecil seperti malaikat.","desc":"Sayap putih dengan lekuk spiral di tengahnya. Bikin rambut terlihat ringan dan manis."},
+    "jepit-stroberi-pink": {"id":"jepit-stroberi-pink","name":"Jepit Stroberi Pink","cat":"jepit","price":12000,"short":"Stroberi pink ditemani bintang kecil.","desc":"Stroberi pink lengkap dengan daun hijau dan dua bintang di sampingnya. Cantik untuk hari yang ingin dibuat spesial."},
+    "jepit-telor-mata-sapi": {"id":"jepit-telor-mata-sapi","name":"Jepit Telur Mata Sapi","cat":"jepit","price":10000,"short":"Sarapan favoritmu, versi aksesoris.","desc":"Telur mata sapi dengan kuning telur yang menggemaskan. Dijamin jadi bahan obrolan."},
+    "jepit-tomat": {"id":"jepit-tomat","name":"Jepit Tomat","cat":"jepit","price":10000,"short":"Tomat merah mengilap dengan daun hijau.","desc":"Tomat merah mungil dengan topi daun hijau. Segar dan mudah dipadukan."},
+    "jepit-kucing-pink": {"id":"jepit-kucing-pink","name":"Jepit Kucing Pink","cat":"jepit","price":11000,"short":"Kucing pink berwajah polos.","desc":"Kucing pink dengan pipi dan mata kecil yang lucu. Manis dipakai di sisi rambut."},
+    "pin-bebek": {"id":"pin-bebek","name":"Pin Bebek","cat":"pin","price":10000,"short":"Bebek kuning kecil yang ceria.","desc":"Bebek kuning dengan pipi pink. Sematkan di tas, jaket, atau topi untuk menambah keceriaan."},
+    "pin-capybara": {"id":"pin-capybara","name":"Pin Capybara","cat":"pin","price":11000,"short":"Capybara cokelat yang santai.","desc":"Capybara dengan hidung cokelat tua dan ekspresi tenang. Pin favorit untuk yang suka hewan unik."},
+    "pin-hantu": {"id":"pin-hantu","name":"Pin Hantu","cat":"pin","price":10000,"short":"Hantu putih yang malu-malu.","desc":"Hantu putih dengan pipi pink. Seram? Justru gemas."},
+    "pin-ikan-pari": {"id":"pin-ikan-pari","name":"Pin Ikan Pari","cat":"pin","price":11000,"short":"Ikan pari biru yang tersenyum.","desc":"Ikan pari biru muda dengan wajah ramah. Cocok untuk kamu yang suka tema laut."},
+    "pin-onigiri": {"id":"pin-onigiri","name":"Pin Onigiri","cat":"pin","price":11000,"short":"Onigiri dengan nori hitam.","desc":"Nasi kepal putih dengan lapisan nori hitam. Camilan yang bisa dibawa ke mana saja."},
+    "pin-topi-jerami": {"id":"pin-topi-jerami","name":"Pin Topi Jerami","cat":"pin","price":11000,"short":"Topi jerami dengan pita merah.","desc":"Topi jerami berwarna cokelat keemasan dengan pita merah. Terasa seperti siap berpetualang."},
+    "pin-tulip-pink": {"id":"pin-tulip-pink","name":"Pin Tulip Pink","cat":"pin","price":12000,"short":"Tulip pink dengan daun hijau berlapis.","desc":"Tulip pink dengan daun hijau yang dicat berlapis. Detailnya paling banyak, cocok jadi hadiah."},
+    "pin-apel-merah": {"id":"pin-apel-merah","name":"Pin Apel Merah","cat":"pin","price":10000,"short":"Apel merah untuk tas dan jaketmu.","desc":"Apel merah dengan daun hijau dan belahan kuning. Mudah dipasang di mana saja."},
+    "pin-bintang-kuning": {"id":"pin-bintang-kuning","name":"Pin Bintang Kuning","cat":"pin","price":10000,"short":"Bintang kuning lembut yang simpel.","desc":"Bintang kuning pastel dengan bentuk membulat. Sederhana tapi manis."}
+  }
+};
+</script>
+
+<script src="assets/app.js"></script>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

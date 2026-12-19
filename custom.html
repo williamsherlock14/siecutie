@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom Order | SieCutie</title>
+  <meta name="description" content="Pesan aksesoris clay handmade sesuai keinginanmu di SieCutie.">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="top">
+    <a class="logo" href="index.html">
+      <img src="img/logo.png" alt="Logo SieCutie">
+      <span>SieCutie</span>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="produk.html">Produk</a>
+      <a href="custom.html">Custom</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <button class="cart-btn" id="openCart">
+      Keranjang <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO CUSTOM -->
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">♡ Made just for you ♡</span>
+        <h1>Bikin Aksesoris<br>Versi Kamu Sendiri!</h1>
+        <p>
+          Punya ide aksesoris clay yang unik? Yuk, wujudkan
+          kreasi impianmu bersama SieCutie. Kamu bisa menentukan
+          bentuk, warna, dan detail sesuai keinginan.
+        </p>
+        <a href="#form-custom" class="btn">Mulai Custom</a>
+      </div>
+
+      <div class="hero-art">
+        <div class="collage">
+          <img src="img/jepit-stroberi-pink.jpg" alt="Contoh jepit stroberi handmade">
+          <img src="img/pin-bebek.jpg" alt="Contoh pin bebek handmade">
+          <img src="img/jepit-kelinci-pink.jpg" alt="Contoh jepit kelinci handmade">
+        </div>
+      </div>
+    </section>
+
+    <!-- INFORMASI CUSTOM -->
+    <section class="sec">
+      <h2>Custom Order</h2>
+      <p class="sub">
+        Ceritakan ide kreatifmu, nanti kita diskusikan bersama!
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <div class="info">
+            <h3>♡ Pilih Bentuk</h3>
+            <p>
+              Kamu bisa menentukan bentuk sesuai ide,
+              seperti hewan, makanan, bunga, karakter,
+              atau bentuk unik lainnya.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="info">
+            <h3>♡ Pilih Warna</h3>
+            <p>
+              Tentukan warna yang kamu suka.
+              Bisa pastel, cerah, netral, atau kombinasi
+              beberapa warna.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="info">
+            <h3>♡ Tentukan Jenis</h3>
+            <p>
+              Pilih jenis aksesoris yang kamu inginkan,
+              misalnya jepit rambut atau pin.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FORM CUSTOM -->
+    <section class="sec" id="form-custom">
+      <h2>Formulir Custom</h2>
+      <p class="sub">
+        Isi detail pesananmu agar kami bisa memahami
+        aksesoris yang ingin kamu buat.
+      </p>
+
+      <div class="card custom-form-card">
+        <form id="customForm">
+
+          <label for="nama">Nama</label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Masukkan nama kamu"
+            required
+          >
+
+          <label for="jenis">Jenis Aksesoris</label>
+          <select id="jenis" name="jenis" required>
+            <option value="">Pilih jenis aksesoris</option>
+            <option value="Jepit rambut">Jepit rambut</option>
+            <option value="Pin">Pin</option>
+           </select>
+
+          <label for="bentuk">Bentuk atau Desain</label>
+          <input
+            type="text"
+            id="bentuk"
+            name="bentuk"
+            placeholder="Contoh: bunga, kucing, stroberi..."
+            required
+          >
+
+          <label for="warna">Warna yang Diinginkan</label>
+          <input
+            type="text"
+            id="warna"
+            name="warna"
+            placeholder="Contoh: pink pastel dan putih"
+            required
+          >
+
+          <label for="jumlah">Jumlah Pesanan</label>
+          <input
+            type="number"
+            id="jumlah"
+            name="jumlah"
+            min="1"
+            value="1"
+            required
+          >
+
+          <label for="referensi">Referensi Desain (Opsional)</label>
+          <textarea
+            id="referensi"
+            name="referensi"
+            rows="3"
+            placeholder="Ceritakan detail desain atau referensi yang kamu inginkan..."
+          ></textarea>
+
+          <label for="catatan">Alamat/label>
+          <textarea
+            id="catatan"
+            name="catatan"
+            rows="3"
+            placeholder="Tuliskan permintaan khusus jika ada..."
+          ></textarea>
+
+          <button type="submit" class="btn wa">
+            Pesan via WhatsApp
+          </button>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- CATATAN -->
+    <section class="sec">
+      <div class="card">
+        <div class="info">
+          <h3>♡ Informasi Pemesanan</h3>
+          <p>
+            Setiap produk dibuat secara handmade.
+            Karena itu, proses pengerjaan membutuhkan waktu.
+            Harga dan estimasi pengerjaan akan didiskusikan
+            terlebih dahulu melalui WhatsApp.
+          </p>
+          <p>
+            Setelah formulir dikirim, kamu akan diarahkan
+            ke WhatsApp untuk membahas detail pesanan
+            bersama SieCutie.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    © <span id="year"></span> SieCutie. Dibuat dengan tangan dan banyak sayang.
+  </footer>
+
+  <!-- KERANJANG -->
+  <div class="veil" id="veil"></div>
+
+  <aside class="drawer" id="drawer" aria-label="Keranjang">
+    <div class="dhead">
+      <h3>Keranjang</h3>
+      <button class="x" data-closecart aria-label="Tutup keranjang">×</button>
+    </div>
+
+    <div id="items" class="items"></div>
+
+    <div class="dfoot" id="dfoot">
+      <label>
+        Nama kamu
+        <input id="cName" placeholder="Opsional">
+      </label>
+
+      <label>
+        Catatan
+        <textarea id="cNote" rows="2" placeholder="Catatan pesanan"></textarea>
+      </label>
+
+      <div class="total">
+        <span>Total (belum ongkir)</span>
+        <b id="total"></b>
+      </div>
+
+      <button class="btn wa" id="chkWa">
+        Checkout via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    document.getElementById("customForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const nama = document.getElementById("nama").value.trim();
+      const jenis = document.getElementById("jenis").value;
+      const bentuk = document.getElementById("bentuk").value.trim();
+      const warna = document.getElementById("warna").value.trim();
+      const jumlah = document.getElementById("jumlah").value;
+      const referensi = document.getElementById("referensi").value.trim();
+      const catatan = document.getElementById("catatan").value.trim();
+
+      const pesan =
+`Halo SieCutie! Aku ingin memesan custom aksesoris.
+
+Nama: ${nama}
+Jenis aksesoris: ${jenis}
+Bentuk/desain: ${bentuk}
+Warna: ${warna}
+Jumlah: ${jumlah}
+Referensi desain: ${referensi || "-"}
+Catatan tambahan: ${catatan || "-"}
+
+Boleh minta informasi harga dan estimasi pengerjaannya? Terima kasih!`;
+
+      const nomorWA = "6285179723825";
+      const url = "https://wa.me/" + nomorWA +
+        "?text=" + encodeURIComponent(pesan);
+
+      window.open(url, "_blank");
+    });
+  </script>
+
+</body>
+</html>

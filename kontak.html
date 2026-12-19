@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak | SieCutie</title>
+  <meta name="description" content="Hubungi SieCutie untuk pertanyaan, pemesanan, dan informasi produk handmade.">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="top">
+    <a class="logo" href="index.html">
+      <img src="img/logo.png" alt="Logo SieCutie">
+      <span>SieCutie</span>
+    </a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="produk.html">Produk</a>
+      <a href="custom.html">Custom</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <button class="cart-btn" id="openCart">
+      Keranjang <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO KONTAK -->
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">♡ We'd love to hear from you ♡</span>
+        <h1>Let's Get in<br>Touch!</h1>
+        <p>
+          Ada pertanyaan tentang produk, pesanan, atau ingin
+          membuat aksesoris custom? Jangan ragu untuk
+          menghubungi SieCutie!
+        </p>
+        <a href="#hubungi" class="btn">Hubungi Kami</a>
+      </div>
+
+      <div class="hero-art">
+        <div class="collage">
+          <img src="img/jepit-apel-merah.jpg" alt="Jepit apel merah">
+          <img src="img/pin-bebek.jpg" alt="Pin bebek">
+          <img src="img/jepit-stroberi-pink.jpg" alt="Jepit stroberi pink">
+        </div>
+      </div>
+    </section>
+
+    <!-- INFORMASI KONTAK -->
+    <section class="sec" id="hubungi">
+      <h2>Hubungi SieCutie</h2>
+      <p class="sub">
+        Kami siap membantu menjawab pertanyaanmu.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <div class="info">
+            <h3>♡ WhatsApp</h3>
+            <p>
+              Hubungi kami untuk bertanya mengenai produk,
+              harga, pemesanan, dan custom order.
+            </p>
+            <a
+              class="btn wa"
+              href="https://wa.me/6285179723825"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat WhatsApp
+            </a>
+          </div>
+        </article>
+
+        
+        <article class="card">
+          <div class="info">
+            <h3>♡ Custom Order</h3>
+            <p>
+              Punya ide desain sendiri? Kamu bisa
+              mengirimkan detail pesanan melalui halaman
+              custom order.
+            </p>
+            <a href="custom.html" class="btn">
+              Buat Pesanan Custom
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FORM PESAN -->
+    <section class="sec">
+      <h2>Kirim Pesan</h2>
+      <p class="sub">
+        Tulis pertanyaan atau pesanmu di bawah ini.
+      </p>
+
+      <div class="card custom-form-card">
+        <form id="contactForm">
+
+          <label for="nama">Nama</label>
+          <input
+            type="text"
+            id="nama"
+            placeholder="Masukkan nama kamu"
+            required
+          >
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Masukkan email kamu"
+            required
+          >
+
+          <label for="subjek">Subjek</label>
+          <select id="subjek" required>
+            <option value="">Pilih subjek pesan</option>
+            <option value="Pertanyaan Produk">Pertanyaan Produk</option>
+            <option value="Informasi Pemesanan">Informasi Pemesanan</option>
+            <option value="Custom Order">Custom Order</option>
+            <option value="Kerja Sama">Kerja Sama</option>
+            <option value="Lainnya">Lainnya</option>
+          </select>
+
+          <label for="pesan">Pesan</label>
+          <textarea
+            id="pesan"
+            rows="5"
+            placeholder="Tuliskan pesan kamu di sini..."
+            required
+          ></textarea>
+
+          <button type="submit" class="btn wa">
+            Kirim Pesan via WhatsApp
+          </button>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- PENUTUP -->
+    <section class="sec">
+      <div class="card">
+        <div class="info">
+          <h3>♡ Thank You!</h3>
+          <p>
+            Terima kasih sudah mengunjungi SieCutie.
+            Setiap dukungan dan pesananmu sangat berarti
+            bagi kami. Semoga kamu menemukan aksesoris
+            handmade yang paling kamu suka!
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    © <span id="year"></span> SieCutie. Dibuat dengan tangan dan banyak sayang.
+  </footer>
+
+  <!-- KERANJANG -->
+  <div class="veil" id="veil"></div>
+
+  <aside class="drawer" id="drawer" aria-label="Keranjang">
+    <div class="dhead">
+      <h3>Keranjang</h3>
+      <button class="x" data-closecart aria-label="Tutup keranjang">×</button>
+    </div>
+
+    <div id="items" class="items"></div>
+
+    <div class="dfoot" id="dfoot">
+      <label>
+        Nama kamu
+        <input id="cName" placeholder="Opsional">
+      </label>
+
+      <label>
+        Catatan
+        <textarea id="cNote" rows="2" placeholder="Catatan pesanan"></textarea>
+      </label>
+
+      <div class="total">
+        <span>Total (belum ongkir)</span>
+        <b id="total"></b>
+      </div>
+
+      <button class="btn wa" id="chkWa">
+        Checkout via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const nama = document.getElementById("nama").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const subjek = document.getElementById("subjek").value;
+      const pesan = document.getElementById("pesan").value.trim();
+
+      const teks =
+`Halo SieCutie!
+
+Nama: ${nama}
+Email: ${email}
+Subjek: ${subjek}
+
+Pesan:
+${pesan}`;
+
+      const nomorWA = "6285179723825";
+      const url = "https://wa.me/" + nomorWA +
+        "?text=" + encodeURIComponent(teks);
+
+      window.open(url, "_blank");
+    });
+  </script>
+
+</body>
+</html>
