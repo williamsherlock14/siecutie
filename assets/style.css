@@ -351,3 +351,326 @@ dialog img {
 .logo span {
   display: inline;
 }
+
+
+/* =========================================
+   CUSTOM & KONTAK - SIECUTIE
+========================================= */
+
+/* HERO CUSTOM DAN KONTAK */
+.hero-copy {
+  min-width: 0;
+}
+
+.hero-copy .eyebrow {
+  display: inline-block;
+  color: var(--blue);
+  font-family: var(--f1);
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.hero-copy h1 {
+  color: var(--ink);
+}
+
+.hero-copy p {
+  line-height: 1.8;
+  margin: 18px 0 24px;
+}
+
+.hero-art {
+  min-width: 0;
+  width: 100%;
+}
+
+.hero-art .collage {
+  position: relative;
+  height: 400px;
+  width: 100%;
+  max-width: 480px;
+  margin: auto;
+}
+
+/* GAMBAR HERO */
+.hero-art .collage img {
+  position: absolute;
+  width: 46%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 9px solid var(--white);
+  border-bottom-width: 18px;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(60, 110, 170, .18);
+}
+
+.hero-art .collage img:nth-child(1) {
+  left: 2%;
+  top: 8%;
+  transform: rotate(-7deg);
+}
+
+.hero-art .collage img:nth-child(2) {
+  right: 2%;
+  top: 2%;
+  transform: rotate(6deg);
+}
+
+.hero-art .collage img:nth-child(3) {
+  left: 28%;
+  bottom: 0;
+  transform: rotate(-2deg);
+}
+
+/* JUDUL SECTION */
+.sec > h2 {
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.sec > .sub {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* KARTU CUSTOM DAN KONTAK */
+.sec .grid .card {
+  border: 1px solid var(--soft);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.sec .grid .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(60, 110, 170, .15);
+}
+
+.sec .grid .card .info {
+  padding: 24px;
+  gap: 12px;
+}
+
+.sec .grid .card .info h3 {
+  color: var(--blue);
+  font-size: 21px;
+}
+
+.sec .grid .card .info p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* TOMBOL */
+.sec .btn {
+  margin-top: 12px;
+  align-self: flex-start;
+}
+
+.sec .btn.wa {
+  color: var(--white);
+}
+
+.sec .btn:hover {
+  transform: translateY(-3px);
+}
+
+/* FORM CUSTOM DAN KONTAK */
+.custom-form-card {
+  max-width: 760px;
+  margin: 30px auto 0;
+  padding: 32px;
+  border: 1px solid var(--soft);
+  border-radius: 24px;
+  box-shadow: 0 8px 25px rgba(60, 110, 170, .12);
+}
+
+.custom-form-card form {
+  display: grid;
+  gap: 10px;
+}
+
+.custom-form-card label {
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.custom-form-card input,
+.custom-form-card select,
+.custom-form-card textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 15px;
+  border: 2px solid var(--sky);
+  border-radius: 13px;
+  background: #fafdff;
+  color: var(--ink);
+  font: 400 15px var(--f2);
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.custom-form-card input:focus,
+.custom-form-card select:focus,
+.custom-form-card textarea:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(91, 155, 224, .12);
+}
+
+.custom-form-card textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.custom-form-card input::placeholder,
+.custom-form-card textarea::placeholder {
+  color: #91a8c0;
+}
+
+.custom-form-card select {
+  cursor: pointer;
+}
+
+.custom-form-card button {
+  width: 100%;
+  margin-top: 18px;
+  font: 700 16px var(--f2);
+}
+
+/* KARTU INFORMASI PENUTUP */
+.sec > .card {
+  border: 1px solid var(--soft);
+}
+
+.sec > .card .info {
+  padding: 26px;
+}
+
+.sec > .card .info h3 {
+  color: var(--blue);
+  font-size: 23px;
+}
+
+.sec > .card .info p {
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* FOOTER */
+footer {
+  background: var(--soft);
+  margin-top: 30px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    gap: 25px;
+    padding-top: 45px;
+  }
+
+  .hero-art .collage {
+    height: 340px;
+  }
+
+  .custom-form-card {
+    max-width: 100%;
+  }
+}
+
+
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 35px 5vw 45px;
+  }
+
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-copy p {
+    font-size: 15px;
+    margin: 15px auto 22px;
+  }
+
+  .hero-copy .btn {
+    margin: 0 auto;
+  }
+
+  .hero-art .collage {
+    height: 290px;
+    max-width: 390px;
+  }
+
+  .hero-art .collage img {
+    width: 44%;
+    border-width: 7px;
+    border-bottom-width: 14px;
+  }
+
+  .sec {
+    padding: 40px 5vw;
+  }
+
+  .sec > h2 {
+    font-size: 27px;
+  }
+
+  .sec > .sub {
+    font-size: 14px;
+  }
+
+  .sec .grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .sec .grid .card .info {
+    padding: 20px;
+  }
+
+  .sec .grid .card .info h3 {
+    font-size: 19px;
+  }
+
+  .sec .grid .card .info p {
+    font-size: 14px;
+  }
+
+  .sec .btn {
+    width: 100%;
+    align-self: stretch;
+  }
+
+  .custom-form-card {
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .custom-form-card input,
+  .custom-form-card select,
+  .custom-form-card textarea {
+    font-size: 14px;
+  }
+
+  .sec > .card .info {
+    padding: 20px;
+  }
+}
+
+
+@media (max-width: 380px) {
+  .hero-art .collage {
+    height: 240px;
+  }
+
+  .hero-copy h1 {
+    font-size: 32px;
+  }
+
+  .custom-form-card {
+    padding: 15px;
+  }
+}
